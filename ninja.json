@@ -1,11 +1,11 @@
 {
   "source": "poe.ninja",
-  "updatedAt": "2026-12-13T07:39:54.078487+00:00",
+  "updatedAt": "2026-12-13T23:07:03.538415+00:00",
   "defaultLeague": "Runes of Aldur",
   "leagues": {
     "Runes of Aldur": {
       "league": "Runes of Aldur",
-      "updatedAt": "2026-12-13T07:39:47.002103+00:00",
+      "updatedAt": "2026-12-13T23:06:58.013298+00:00",
       "categories": [
         "Currency",
         "Fragments",
@@ -7771,7 +7771,7 @@
     },
     "Forbidden Rites": {
       "league": "Forbidden Rites",
-      "updatedAt": "2026-12-13T07:39:50.722779+00:00",
+      "updatedAt": "2026-12-13T23:07:00.795726+00:00",
       "categories": [
         "Currency",
         "Fragments",
@@ -18588,7 +18588,7 @@
     },
     "Standard": {
       "league": "Standard",
-      "updatedAt": "2026-12-13T07:39:54.078430+00:00",
+      "updatedAt": "2026-12-13T23:07:03.538371+00:00",
       "categories": [
         "Currency",
         "Fragments",
@@ -18606,85 +18606,36 @@
       ],
       "majorCurrencies": {
         "divine": null,
-        "chaos": {
-          "id": "chaos",
-          "name": "Chaos Orb",
-          "value": 1.0,
-          "volumePerHour": 0.1667,
-          "pairs": []
-        },
+        "chaos": null,
         "exalted": {
           "id": "exalted",
           "name": "Exalted Orb",
-          "value": 1.0,
-          "volumePerHour": 0.1667,
+          "value": null,
+          "volumePerHour": null,
           "pairs": []
         }
       },
       "items": {
-        "chaos": {
-          "id": "chaos",
-          "name": "Chaos Orb",
-          "category": "Currency",
-          "value": 1.0,
-          "volumePerHour": 0.1667,
-          "pairs": [],
-          "raw": {
-            "id": "chaos",
-            "primaryValue": 1,
-            "volumePrimaryValue": 0.1667,
-            "maxVolumeCurrency": "exalted",
-            "maxVolumeRate": 1,
-            "sparkline": {
-              "totalChange": 0,
-              "data": [
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                0
-              ]
-            }
-          }
-        },
         "exalted": {
           "id": "exalted",
           "name": "Exalted Orb",
           "category": "Currency",
-          "value": 1.0,
-          "volumePerHour": 0.1667,
+          "value": null,
+          "volumePerHour": null,
           "pairs": [],
           "raw": {
-            "id": "exalted",
-            "primaryValue": 1,
-            "volumePrimaryValue": 0.1667,
-            "maxVolumeCurrency": "chaos",
-            "maxVolumeRate": 1,
-            "sparkline": {
-              "totalChange": 0,
-              "data": [
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                0
-              ]
-            }
+            "id": "exalted"
           }
         },
-        "lesser-jewellers-orb": {
-          "id": "lesser-jewellers-orb",
-          "name": "Lesser Jeweller's Orb",
+        "chance-shard": {
+          "id": "chance-shard",
+          "name": "Chance Shard",
           "category": "Currency",
           "value": 1.0,
           "volumePerHour": 0.1667,
           "pairs": [],
           "raw": {
-            "id": "lesser-jewellers-orb",
+            "id": "chance-shard",
             "primaryValue": 1,
             "volumePrimaryValue": 0.1667,
             "maxVolumeCurrency": "exalted",
