@@ -1,11 +1,11 @@
 {
   "source": "poe.ninja",
-  "updatedAt": "2026-12-13T23:07:03.538415+00:00",
+  "updatedAt": "2026-12-14T10:40:03.378100+00:00",
   "defaultLeague": "Runes of Aldur",
   "leagues": {
     "Runes of Aldur": {
       "league": "Runes of Aldur",
-      "updatedAt": "2026-12-13T23:06:58.013298+00:00",
+      "updatedAt": "2026-12-14T10:39:58.026386+00:00",
       "categories": [
         "Currency",
         "Fragments",
@@ -7771,7 +7771,7 @@
     },
     "Forbidden Rites": {
       "league": "Forbidden Rites",
-      "updatedAt": "2026-12-13T23:07:00.795726+00:00",
+      "updatedAt": "2026-12-14T10:40:00.684157+00:00",
       "categories": [
         "Currency",
         "Fragments",
