@@ -1,11 +1,11 @@
 {
   "source": "poe.ninja",
-  "updatedAt": "2026-12-14T10:40:03.378100+00:00",
+  "updatedAt": "2026-12-15T07:57:19.214138+00:00",
   "defaultLeague": "Runes of Aldur",
   "leagues": {
     "Runes of Aldur": {
       "league": "Runes of Aldur",
-      "updatedAt": "2026-12-14T10:39:58.026386+00:00",
+      "updatedAt": "2026-12-15T07:57:14.553373+00:00",
       "categories": [
         "Currency",
         "Fragments",
@@ -7771,7 +7771,7 @@
     },
     "Forbidden Rites": {
       "league": "Forbidden Rites",
-      "updatedAt": "2026-12-14T10:40:00.684157+00:00",
+      "updatedAt": "2026-12-15T07:57:16.754290+00:00",
       "categories": [
         "Currency",
         "Fragments",
@@ -18588,7 +18588,7 @@
     },
     "Standard": {
       "league": "Standard",
-      "updatedAt": "2026-12-13T23:07:03.538371+00:00",
+      "updatedAt": "2026-12-15T07:57:19.214109+00:00",
       "categories": [
         "Currency",
         "Fragments",
@@ -18606,36 +18606,112 @@
       ],
       "majorCurrencies": {
         "divine": null,
-        "chaos": null,
+        "chaos": {
+          "id": "chaos",
+          "name": "Chaos Orb",
+          "value": 1.0,
+          "volumePerHour": 0.1667,
+          "pairs": []
+        },
         "exalted": {
           "id": "exalted",
           "name": "Exalted Orb",
-          "value": null,
-          "volumePerHour": null,
+          "value": 1.0,
+          "volumePerHour": 0.1667,
           "pairs": []
         }
       },
       "items": {
-        "exalted": {
-          "id": "exalted",
-          "name": "Exalted Orb",
-          "category": "Currency",
-          "value": null,
-          "volumePerHour": null,
-          "pairs": [],
-          "raw": {
-            "id": "exalted"
-          }
-        },
-        "chance-shard": {
-          "id": "chance-shard",
-          "name": "Chance Shard",
+        "chaos": {
+          "id": "chaos",
+          "name": "Chaos Orb",
           "category": "Currency",
           "value": 1.0,
           "volumePerHour": 0.1667,
           "pairs": [],
           "raw": {
-            "id": "chance-shard",
+            "id": "chaos",
+            "primaryValue": 1,
+            "volumePrimaryValue": 0.1667,
+            "maxVolumeCurrency": "exalted",
+            "maxVolumeRate": 1,
+            "sparkline": {
+              "totalChange": 0,
+              "data": [
+                null,
+                null,
+                null,
+                null,
+                0,
+                null,
+                0
+              ]
+            }
+          }
+        },
+        "exalted": {
+          "id": "exalted",
+          "name": "Exalted Orb",
+          "category": "Currency",
+          "value": 1.0,
+          "volumePerHour": 0.1667,
+          "pairs": [],
+          "raw": {
+            "id": "exalted",
+            "primaryValue": 1,
+            "volumePrimaryValue": 0.1667,
+            "maxVolumeCurrency": "chaos",
+            "maxVolumeRate": 1,
+            "sparkline": {
+              "totalChange": 0,
+              "data": [
+                null,
+                null,
+                null,
+                null,
+                0,
+                null,
+                0
+              ]
+            }
+          }
+        },
+        "uncut-support-gem-4": {
+          "id": "uncut-support-gem-4",
+          "name": "Uncut Support Gem (Level 4)",
+          "category": "UncutGems",
+          "value": 5.0,
+          "volumePerHour": 0.8333,
+          "pairs": [],
+          "raw": {
+            "id": "uncut-support-gem-4",
+            "primaryValue": 5,
+            "volumePrimaryValue": 0.8333,
+            "maxVolumeCurrency": "exalted",
+            "maxVolumeRate": 0.2,
+            "sparkline": {
+              "totalChange": 0,
+              "data": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                0
+              ]
+            }
+          }
+        },
+        "lesser-essence-of-insulation": {
+          "id": "lesser-essence-of-insulation",
+          "name": "Lesser Essence of Insulation",
+          "category": "Essences",
+          "value": 1.0,
+          "volumePerHour": 0.1667,
+          "pairs": [],
+          "raw": {
+            "id": "lesser-essence-of-insulation",
             "primaryValue": 1,
             "volumePrimaryValue": 0.1667,
             "maxVolumeCurrency": "exalted",
