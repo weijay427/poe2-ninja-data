@@ -1,11 +1,11 @@
 {
   "source": "poe.ninja",
-  "updatedAt": "2027-01-02T00:37:44.207097+00:00",
+  "updatedAt": "2027-01-02T07:02:02.600584+00:00",
   "defaultLeague": "Runes of Aldur",
   "leagues": {
     "Runes of Aldur": {
       "league": "Runes of Aldur",
-      "updatedAt": "2027-01-02T00:37:40.255123+00:00",
+      "updatedAt": "2027-01-02T07:02:00.128309+00:00",
       "categories": [
         "Currency",
         "Fragments",
@@ -7771,7 +7771,7 @@
     },
     "Forbidden Rites": {
       "league": "Forbidden Rites",
-      "updatedAt": "2027-01-02T00:37:42.176663+00:00",
+      "updatedAt": "2027-01-02T07:02:01.696639+00:00",
       "categories": [
         "Currency",
         "Fragments",
@@ -18588,7 +18588,7 @@
     },
     "Standard": {
       "league": "Standard",
-      "updatedAt": "2027-01-02T00:37:44.207045+00:00",
+      "updatedAt": "2027-01-02T07:02:02.600553+00:00",
       "categories": [
         "Currency",
         "Fragments",
@@ -18609,21 +18609,21 @@
           "id": "divine",
           "name": "Divine Orb",
           "value": 1.0,
-          "volumePerHour": 5.33,
+          "volumePerHour": 2.83,
           "pairs": []
         },
         "chaos": {
           "id": "chaos",
           "name": "Chaos Orb",
-          "value": 0.06997,
-          "volumePerHour": 4.0,
+          "value": 0.05,
+          "volumePerHour": 2.83,
           "pairs": []
         },
         "exalted": {
           "id": "exalted",
           "name": "Exalted Orb",
-          "value": 0.01615,
-          "volumePerHour": 5.33,
+          "value": 0.01712,
+          "volumePerHour": 2.83,
           "pairs": []
         }
       },
@@ -18632,25 +18632,25 @@
           "id": "alch",
           "name": "Orb of Alchemy",
           "category": "Currency",
-          "value": 0.0143,
-          "volumePerHour": 0.2073,
+          "value": 0.01712,
+          "volumePerHour": 0.05707,
           "pairs": [],
           "raw": {
             "id": "alch",
-            "primaryValue": 0.0143,
-            "volumePrimaryValue": 0.2073,
+            "primaryValue": 0.01712,
+            "volumePrimaryValue": 0.05707,
             "maxVolumeCurrency": "exalted",
-            "maxVolumeRate": 1.13,
+            "maxVolumeRate": 1,
             "sparkline": {
-              "totalChange": -41.0,
+              "totalChange": 0,
               "data": [
                 null,
-                -57.14,
-                -76.15,
-                -73.16,
-                -62.23,
-                -60.4,
-                -41.0
+                -40.48,
+                -70.03,
+                -4.43,
+                -71.0,
+                -36.26,
+                0
               ]
             }
           }
@@ -18659,25 +18659,25 @@
           "id": "exalted",
           "name": "Exalted Orb",
           "category": "Currency",
-          "value": 0.01615,
-          "volumePerHour": 5.33,
+          "value": 0.01712,
+          "volumePerHour": 2.83,
           "pairs": [],
           "raw": {
             "id": "exalted",
-            "primaryValue": 0.01615,
-            "volumePrimaryValue": 5.33,
+            "primaryValue": 0.01712,
+            "volumePrimaryValue": 2.83,
             "maxVolumeCurrency": "divine",
-            "maxVolumeRate": 61.91,
+            "maxVolumeRate": 58.41,
             "sparkline": {
-              "totalChange": -64.23,
+              "totalChange": -60.58,
               "data": [
-                -6.26,
-                -11.34,
-                -24.05,
-                -41.52,
-                -57.27,
-                -65.19,
-                -64.23
+                -2.59,
+                -8.29,
+                -25.98,
+                -42.27,
+                -59.57,
+                -62.42,
+                -60.58
               ]
             }
           }
@@ -18686,25 +18686,25 @@
           "id": "annul",
           "name": "Orb of Annulment",
           "category": "Currency",
-          "value": 0.1898,
-          "volumePerHour": 0.1265,
+          "value": 1.0,
+          "volumePerHour": 0.1667,
           "pairs": [],
           "raw": {
             "id": "annul",
-            "primaryValue": 0.1898,
-            "volumePrimaryValue": 0.1265,
-            "maxVolumeCurrency": "exalted",
-            "maxVolumeRate": 0.08511,
+            "primaryValue": 1,
+            "volumePrimaryValue": 0.1667,
+            "maxVolumeCurrency": "divine",
+            "maxVolumeRate": 1,
             "sparkline": {
-              "totalChange": 1075,
+              "totalChange": 66.67,
               "data": [
-                994.4,
                 0,
-                1125,
-                1000,
-                451.0,
-                300,
-                1075
+                66.67,
+                25.0,
+                null,
+                -16.67,
+                45.83,
+                66.67
               ]
             }
           }
@@ -18713,25 +18713,25 @@
           "id": "artificers",
           "name": "Artificer's Orb",
           "category": "Currency",
-          "value": 0.01053,
-          "volumePerHour": 0.04038,
+          "value": 0.01323,
+          "volumePerHour": 0.04851,
           "pairs": [],
           "raw": {
             "id": "artificers",
-            "primaryValue": 0.01053,
-            "volumePrimaryValue": 0.04038,
+            "primaryValue": 0.01323,
+            "volumePrimaryValue": 0.04851,
             "maxVolumeCurrency": "exalted",
-            "maxVolumeRate": 1.53,
+            "maxVolumeRate": 1.29,
             "sparkline": {
-              "totalChange": -55.28,
+              "totalChange": -52.45,
               "data": [
-                38.68,
-                -42.99,
-                -30.89,
-                6.12,
-                -47.53,
-                -69.52,
-                -55.28
+                4.33,
+                -46.52,
+                -31.83,
+                8.91,
+                -69.32,
+                -67.42,
+                -52.45
               ]
             }
           }
@@ -18740,25 +18740,25 @@
           "id": "chaos",
           "name": "Chaos Orb",
           "category": "Currency",
-          "value": 0.06997,
-          "volumePerHour": 4.0,
+          "value": 0.05,
+          "volumePerHour": 2.83,
           "pairs": [],
           "raw": {
             "id": "chaos",
-            "primaryValue": 0.06997,
-            "volumePrimaryValue": 4.0,
+            "primaryValue": 0.05,
+            "volumePrimaryValue": 2.83,
             "maxVolumeCurrency": "divine",
-            "maxVolumeRate": 14.29,
+            "maxVolumeRate": 20,
             "sparkline": {
-              "totalChange": -28.03,
+              "totalChange": -49.06,
               "data": [
                 0,
-                9.12,
-                -1.05,
-                0.51,
-                -23.93,
-                -24.91,
-                -28.03
+                11.19,
+                2.9,
+                -13.33,
+                -32.08,
+                -23.65,
+                -49.06
               ]
             }
           }
@@ -18767,25 +18767,25 @@
           "id": "chance",
           "name": "Orb of Chance",
           "category": "Currency",
-          "value": 0.1115,
-          "volumePerHour": 0.1858,
+          "value": 0.4737,
+          "volumePerHour": 1.5,
           "pairs": [],
           "raw": {
             "id": "chance",
-            "primaryValue": 0.1115,
-            "volumePrimaryValue": 0.1858,
-            "maxVolumeCurrency": "exalted",
-            "maxVolumeRate": 0.1449,
+            "primaryValue": 0.4737,
+            "volumePrimaryValue": 1.5,
+            "maxVolumeCurrency": "divine",
+            "maxVolumeRate": 2.11,
             "sparkline": {
-              "totalChange": 53.33,
+              "totalChange": -5.26,
               "data": [
-                10.81,
-                -27.06,
-                35.88,
-                64.74,
-                55.43,
-                34.51,
-                53.33
+                0,
+                43.14,
+                0,
+                -18.28,
+                36.0,
+                -22.22,
+                -5.26
               ]
             }
           }
@@ -18795,24 +18795,24 @@
           "name": "Divine Orb",
           "category": "Currency",
           "value": 1.0,
-          "volumePerHour": 5.33,
+          "volumePerHour": 2.83,
           "pairs": [],
           "raw": {
             "id": "divine",
             "primaryValue": 1,
-            "volumePrimaryValue": 5.33,
+            "volumePrimaryValue": 2.83,
             "maxVolumeCurrency": "exalted",
-            "maxVolumeRate": 0.01615,
+            "maxVolumeRate": 0.01712,
             "sparkline": {
-              "totalChange": 178.7,
+              "totalChange": 152.4,
               "data": [
-                6.47,
-                12.46,
-                33.42,
-                71.66,
-                142.6,
-                187.0,
-                178.7
+                2.25,
+                8.49,
+                36.22,
+                72.85,
+                151.8,
+                166.4,
+                152.4
               ]
             }
           }
@@ -18821,25 +18821,25 @@
           "id": "lesser-jewellers-orb",
           "name": "Lesser Jeweller's Orb",
           "category": "Currency",
-          "value": 0.001864,
-          "volumePerHour": 0.008077,
+          "value": 0.00214,
+          "volumePerHour": 0.01712,
           "pairs": [],
           "raw": {
             "id": "lesser-jewellers-orb",
-            "primaryValue": 0.001864,
-            "volumePrimaryValue": 0.008077,
+            "primaryValue": 0.00214,
+            "volumePrimaryValue": 0.01712,
             "maxVolumeCurrency": "exalted",
-            "maxVolumeRate": 8.67,
+            "maxVolumeRate": 8,
             "sparkline": {
-              "totalChange": -17.64,
+              "totalChange": -25.0,
               "data": [
-                0,
-                88.44,
-                114.8,
-                94.88,
-                28.6,
-                10.25,
-                -17.64
+                -10.23,
+                68.33,
+                68.43,
+                68.25,
+                -0.11,
+                -9.52,
+                -25.0
               ]
             }
           }
@@ -18848,79 +18848,25 @@
           "id": "regal",
           "name": "Regal Orb",
           "category": "Currency",
-          "value": 0.004473,
-          "volumePerHour": 0.1938,
+          "value": 0.005707,
+          "volumePerHour": 0.03139,
           "pairs": [],
           "raw": {
             "id": "regal",
-            "primaryValue": 0.004473,
-            "volumePrimaryValue": 0.1938,
+            "primaryValue": 0.005707,
+            "volumePrimaryValue": 0.03139,
             "maxVolumeCurrency": "exalted",
-            "maxVolumeRate": 3.61,
+            "maxVolumeRate": 3,
             "sparkline": {
-              "totalChange": 36.59,
+              "totalChange": 33.33,
               "data": [
-                23.19,
-                -36.96,
-                -44.97,
-                -54.6,
-                -25.88,
-                -58.72,
-                36.59
-              ]
-            }
-          }
-        },
-        "bauble": {
-          "id": "bauble",
-          "name": "Glassblower's Bauble",
-          "category": "Currency",
-          "value": 0.05,
-          "volumePerHour": 0.1667,
-          "pairs": [],
-          "raw": {
-            "id": "bauble",
-            "primaryValue": 0.05,
-            "volumePrimaryValue": 0.1667,
-            "maxVolumeCurrency": "divine",
-            "maxVolumeRate": 20,
-            "sparkline": {
-              "totalChange": -14.29,
-              "data": [
-                null,
-                null,
-                null,
-                null,
-                null,
-                0,
-                -14.29
-              ]
-            }
-          }
-        },
-        "perfect-jewellers-orb": {
-          "id": "perfect-jewellers-orb",
-          "name": "Perfect Jeweller's Orb",
-          "category": "Currency",
-          "value": 2.5,
-          "volumePerHour": 4.17,
-          "pairs": [],
-          "raw": {
-            "id": "perfect-jewellers-orb",
-            "primaryValue": 2.5,
-            "volumePrimaryValue": 4.17,
-            "maxVolumeCurrency": "divine",
-            "maxVolumeRate": 0.4,
-            "sparkline": {
-              "totalChange": -36.97,
-              "data": [
-                0,
-                -7.98,
-                0.84,
-                -66.39,
-                -32.77,
-                -6.16,
-                -36.97
+                -0.1,
+                -48.88,
+                -55.38,
+                -63.18,
+                -39.89,
+                -66.52,
+                33.33
               ]
             }
           }
@@ -18929,25 +18875,79 @@
           "id": "scrap",
           "name": "Armourer's Scrap",
           "category": "Currency",
-          "value": 0.006461,
-          "volumePerHour": 0.2477,
+          "value": 0.004154,
+          "volumePerHour": 0.09416,
           "pairs": [],
           "raw": {
             "id": "scrap",
-            "primaryValue": 0.006461,
-            "volumePrimaryValue": 0.2477,
+            "primaryValue": 0.004154,
+            "volumePrimaryValue": 0.09416,
             "maxVolumeCurrency": "exalted",
-            "maxVolumeRate": 2.5,
+            "maxVolumeRate": 4.12,
             "sparkline": {
-              "totalChange": -43.33,
+              "totalChange": -78.15,
               "data": [
-                -31.52,
-                -57.38,
-                1.34,
-                20.16,
-                -30.09,
-                -4.25,
-                -43.33
+                -75.09,
+                -67.31,
+                -27.92,
+                -44.77,
+                -41.36,
+                -51.39,
+                -78.15
+              ]
+            }
+          }
+        },
+        "perfect-chaos-orb": {
+          "id": "perfect-chaos-orb",
+          "name": "Perfect Chaos Orb",
+          "category": "Currency",
+          "value": 2.0,
+          "volumePerHour": 0.3333,
+          "pairs": [],
+          "raw": {
+            "id": "perfect-chaos-orb",
+            "primaryValue": 2,
+            "volumePrimaryValue": 0.3333,
+            "maxVolumeCurrency": "divine",
+            "maxVolumeRate": 0.5,
+            "sparkline": {
+              "totalChange": -33.33,
+              "data": [
+                null,
+                0,
+                null,
+                -33.33,
+                null,
+                null,
+                -33.33
+              ]
+            }
+          }
+        },
+        "perfect-jewellers-orb": {
+          "id": "perfect-jewellers-orb",
+          "name": "Perfect Jeweller's Orb",
+          "category": "Currency",
+          "value": 3.0,
+          "volumePerHour": 4.0,
+          "pairs": [],
+          "raw": {
+            "id": "perfect-jewellers-orb",
+            "primaryValue": 3,
+            "volumePrimaryValue": 4.0,
+            "maxVolumeCurrency": "divine",
+            "maxVolumeRate": 0.3333,
+            "sparkline": {
+              "totalChange": -25,
+              "data": [
+                0.17,
+                -2.08,
+                -15.0,
+                -75,
+                -33.33,
+                -1.39,
+                -25
               ]
             }
           }
@@ -18956,106 +18956,52 @@
           "id": "etcher",
           "name": "Arcanist's Etcher",
           "category": "Currency",
-          "value": 0.004038,
-          "volumePerHour": 0.01615,
+          "value": 0.00428,
+          "volumePerHour": 0.01141,
           "pairs": [],
           "raw": {
             "id": "etcher",
-            "primaryValue": 0.004038,
-            "volumePrimaryValue": 0.01615,
+            "primaryValue": 0.00428,
+            "volumePrimaryValue": 0.01141,
             "maxVolumeCurrency": "exalted",
             "maxVolumeRate": 4,
             "sparkline": {
-              "totalChange": -18.75,
+              "totalChange": -13.04,
               "data": [
-                -35.0,
-                97.11,
-                42.19,
-                -26.88,
-                -44.48,
-                -22.83,
-                -18.75
-              ]
-            }
-          }
-        },
-        "aug": {
-          "id": "aug",
-          "name": "Orb of Augmentation",
-          "category": "Currency",
-          "value": 0.0004895,
-          "volumePerHour": 0.002692,
-          "pairs": [],
-          "raw": {
-            "id": "aug",
-            "primaryValue": 0.0004895,
-            "volumePrimaryValue": 0.002692,
-            "maxVolumeCurrency": "exalted",
-            "maxVolumeRate": 33,
-            "sparkline": {
-              "totalChange": 81.82,
-              "data": [
-                13.21,
-                8.12,
-                null,
-                -20.0,
-                8.78,
-                -0.83,
-                81.82
-              ]
-            }
-          }
-        },
-        "chance-shard": {
-          "id": "chance-shard",
-          "name": "Chance Shard",
-          "category": "Currency",
-          "value": 0.03231,
-          "volumePerHour": 0.005384,
-          "pairs": [],
-          "raw": {
-            "id": "chance-shard",
-            "primaryValue": 0.03231,
-            "volumePrimaryValue": 0.005384,
-            "maxVolumeCurrency": "exalted",
-            "maxVolumeRate": 0.5,
-            "sparkline": {
-              "totalChange": -33.33,
-              "data": [
-                null,
-                null,
-                null,
-                null,
-                null,
                 0,
-                -33.33
+                151.2,
+                52.17,
+                -21.74,
+                -44.73,
+                -1.31,
+                -13.04
               ]
             }
           }
         },
-        "perfect-exalted-orb": {
-          "id": "perfect-exalted-orb",
-          "name": "Perfect Exalted Orb",
+        "bauble": {
+          "id": "bauble",
+          "name": "Glassblower's Bauble",
           "category": "Currency",
-          "value": 0.09692,
-          "volumePerHour": 0.01615,
+          "value": 0.02568,
+          "volumePerHour": 0.02568,
           "pairs": [],
           "raw": {
-            "id": "perfect-exalted-orb",
-            "primaryValue": 0.09692,
-            "volumePrimaryValue": 0.01615,
+            "id": "bauble",
+            "primaryValue": 0.02568,
+            "volumePrimaryValue": 0.02568,
             "maxVolumeCurrency": "exalted",
-            "maxVolumeRate": 0.1667,
+            "maxVolumeRate": 0.6667,
             "sparkline": {
-              "totalChange": 0,
+              "totalChange": -25.0,
               "data": [
+                0,
                 null,
+                -50,
                 null,
-                null,
-                null,
-                null,
-                null,
-                0
+                -33.33,
+                -37.5,
+                -25.0
               ]
             }
           }
@@ -19064,52 +19010,52 @@
           "id": "gcp",
           "name": "Gemcutter's Prism",
           "category": "Currency",
-          "value": 0.08077,
-          "volumePerHour": 0.35,
+          "value": 0.06705,
+          "volumePerHour": 0.4023,
           "pairs": [],
           "raw": {
             "id": "gcp",
-            "primaryValue": 0.08077,
-            "volumePrimaryValue": 0.35,
+            "primaryValue": 0.06705,
+            "volumePrimaryValue": 0.4023,
             "maxVolumeCurrency": "exalted",
-            "maxVolumeRate": 0.2,
+            "maxVolumeRate": 0.2553,
             "sparkline": {
-              "totalChange": 400,
+              "totalChange": 226.4,
               "data": [
-                224.2,
-                287.0,
-                275.7,
-                280.4,
-                247.8,
-                267.7,
-                400
+                261.8,
+                208.6,
+                208.0,
+                207.7,
+                202.1,
+                194.0,
+                226.4
               ]
             }
           }
         },
-        "greater-chaos-orb": {
-          "id": "greater-chaos-orb",
-          "name": "Greater Chaos Orb",
+        "greater-exalted-orb": {
+          "id": "greater-exalted-orb",
+          "name": "Greater Exalted Orb",
           "category": "Currency",
-          "value": 1.62,
-          "volumePerHour": 0.2692,
+          "value": 1.0,
+          "volumePerHour": 0.1667,
           "pairs": [],
           "raw": {
-            "id": "greater-chaos-orb",
-            "primaryValue": 1.62,
-            "volumePrimaryValue": 0.2692,
-            "maxVolumeCurrency": "exalted",
-            "maxVolumeRate": 0.01,
+            "id": "greater-exalted-orb",
+            "primaryValue": 1,
+            "volumePrimaryValue": 0.1667,
+            "maxVolumeCurrency": "divine",
+            "maxVolumeRate": 1,
             "sparkline": {
-              "totalChange": 1900,
+              "totalChange": 900,
               "data": [
+                0,
                 null,
-                60,
-                60,
+                400,
                 null,
-                10.0,
                 null,
-                1900
+                null,
+                900
               ]
             }
           }
@@ -19118,25 +19064,52 @@
           "id": "greater-jewellers-orb",
           "name": "Greater Jeweller's Orb",
           "category": "Currency",
-          "value": 0.07134,
-          "volumePerHour": 0.1427,
+          "value": 0.06634,
+          "volumePerHour": 0.1769,
           "pairs": [],
           "raw": {
             "id": "greater-jewellers-orb",
-            "primaryValue": 0.07134,
-            "volumePrimaryValue": 0.1427,
+            "primaryValue": 0.06634,
+            "volumePrimaryValue": 0.1769,
             "maxVolumeCurrency": "exalted",
-            "maxVolumeRate": 0.2264,
+            "maxVolumeRate": 0.2581,
             "sparkline": {
-              "totalChange": 8.48,
+              "totalChange": 29.17,
               "data": [
-                130.4,
-                71.22,
-                70.86,
-                64.52,
-                57.71,
-                17.64,
-                8.48
+                215.2,
+                202.0,
+                108.2,
+                102.2,
+                134.9,
+                31.26,
+                29.17
+              ]
+            }
+          }
+        },
+        "vaal-cultivation-orb": {
+          "id": "vaal-cultivation-orb",
+          "name": "Vaal Cultivation Orb",
+          "category": "Currency",
+          "value": 1.0,
+          "volumePerHour": 0.1667,
+          "pairs": [],
+          "raw": {
+            "id": "vaal-cultivation-orb",
+            "primaryValue": 1,
+            "volumePrimaryValue": 0.1667,
+            "maxVolumeCurrency": "divine",
+            "maxVolumeRate": 1,
+            "sparkline": {
+              "totalChange": 0,
+              "data": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                0
               ]
             }
           }
@@ -19145,25 +19118,25 @@
           "id": "vaal",
           "name": "Vaal Orb",
           "category": "Currency",
-          "value": 0.03332,
-          "volumePerHour": 0.08884,
+          "value": 0.04286,
+          "volumePerHour": 0.5,
           "pairs": [],
           "raw": {
             "id": "vaal",
-            "primaryValue": 0.03332,
-            "volumePrimaryValue": 0.08884,
-            "maxVolumeCurrency": "exalted",
-            "maxVolumeRate": 0.4848,
+            "primaryValue": 0.04286,
+            "volumePrimaryValue": 0.5,
+            "maxVolumeCurrency": "divine",
+            "maxVolumeRate": 23.33,
             "sparkline": {
-              "totalChange": 106.2,
+              "totalChange": -48.57,
               "data": [
-                64.24,
                 0,
-                28.16,
-                38.53,
-                34.6,
-                90.78,
-                106.2
+                null,
+                20.0,
+                null,
+                null,
+                -33.33,
+                -48.57
               ]
             }
           }
@@ -19172,25 +19145,79 @@
           "id": "whetstone",
           "name": "Blacksmith's Whetstone",
           "category": "Currency",
-          "value": 0.007197,
-          "volumePerHour": 0.2423,
+          "value": 0.008926,
+          "volumePerHour": 0.1741,
           "pairs": [],
           "raw": {
             "id": "whetstone",
-            "primaryValue": 0.007197,
-            "volumePrimaryValue": 0.2423,
+            "primaryValue": 0.008926,
+            "volumePrimaryValue": 0.1741,
             "maxVolumeCurrency": "exalted",
-            "maxVolumeRate": 2.24,
+            "maxVolumeRate": 1.92,
             "sparkline": {
-              "totalChange": 3.96,
+              "totalChange": 17.31,
               "data": [
-                49.19,
-                -34.77,
-                -23.01,
-                2.59,
-                -2.39,
-                -4.92,
-                3.96
+                38.44,
+                -45.73,
+                -21.37,
+                -0.29,
+                -3.96,
+                11.6,
+                17.31
+              ]
+            }
+          }
+        },
+        "uncut-skill-gem-14": {
+          "id": "uncut-skill-gem-14",
+          "name": "Uncut Skill Gem (Level 14)",
+          "category": "UncutGems",
+          "value": 0.001712,
+          "volumePerHour": 0.002853,
+          "pairs": [],
+          "raw": {
+            "id": "uncut-skill-gem-14",
+            "primaryValue": 0.001712,
+            "volumePrimaryValue": 0.002853,
+            "maxVolumeCurrency": "exalted",
+            "maxVolumeRate": 10,
+            "sparkline": {
+              "totalChange": -10.0,
+              "data": [
+                null,
+                0,
+                -10.0,
+                null,
+                260.0,
+                -10.0,
+                -10.0
+              ]
+            }
+          }
+        },
+        "uncut-spirit-gem-19": {
+          "id": "uncut-spirit-gem-19",
+          "name": "Uncut Spirit Gem (Level 19)",
+          "category": "UncutGems",
+          "value": 0.4109,
+          "volumePerHour": 0.06848,
+          "pairs": [],
+          "raw": {
+            "id": "uncut-spirit-gem-19",
+            "primaryValue": 0.4109,
+            "volumePrimaryValue": 0.06848,
+            "maxVolumeCurrency": "exalted",
+            "maxVolumeRate": 0.04167,
+            "sparkline": {
+              "totalChange": -4,
+              "data": [
+                0,
+                -10.0,
+                null,
+                -20,
+                -42.0,
+                -17.0,
+                -4
               ]
             }
           }
@@ -19199,79 +19226,25 @@
           "id": "uncut-skill-gem-15",
           "name": "Uncut Skill Gem (Level 15)",
           "category": "UncutGems",
-          "value": 0.004038,
-          "volumePerHour": 0.008077,
+          "value": 0.00428,
+          "volumePerHour": 0.002853,
           "pairs": [],
           "raw": {
             "id": "uncut-skill-gem-15",
-            "primaryValue": 0.004038,
-            "volumePrimaryValue": 0.008077,
+            "primaryValue": 0.00428,
+            "volumePrimaryValue": 0.002853,
             "maxVolumeCurrency": "exalted",
             "maxVolumeRate": 4,
             "sparkline": {
-              "totalChange": -16.67,
+              "totalChange": -62.5,
               "data": [
-                122.2,
-                4.17,
-                -38.94,
-                -33.33,
-                -16.67,
+                -43.75,
+                -62.5,
+                -72.52,
+                -67.5,
+                -62.5,
                 null,
-                -16.67
-              ]
-            }
-          }
-        },
-        "uncut-skill-gem-16": {
-          "id": "uncut-skill-gem-16",
-          "name": "Uncut Skill Gem (Level 16)",
-          "category": "UncutGems",
-          "value": 0.003231,
-          "volumePerHour": 0.002692,
-          "pairs": [],
-          "raw": {
-            "id": "uncut-skill-gem-16",
-            "primaryValue": 0.003231,
-            "volumePrimaryValue": 0.002692,
-            "maxVolumeCurrency": "exalted",
-            "maxVolumeRate": 5,
-            "sparkline": {
-              "totalChange": -41.05,
-              "data": [
-                0,
-                96.49,
-                -39.71,
-                -14.85,
-                -60.7,
-                -14.04,
-                -41.05
-              ]
-            }
-          }
-        },
-        "uncut-skill-gem-17": {
-          "id": "uncut-skill-gem-17",
-          "name": "Uncut Skill Gem (Level 17)",
-          "category": "UncutGems",
-          "value": 0.0114,
-          "volumePerHour": 0.03231,
-          "pairs": [],
-          "raw": {
-            "id": "uncut-skill-gem-17",
-            "primaryValue": 0.0114,
-            "volumePrimaryValue": 0.03231,
-            "maxVolumeCurrency": "exalted",
-            "maxVolumeRate": 1.42,
-            "sparkline": {
-              "totalChange": -29.41,
-              "data": [
-                -5.33,
-                -7.41,
-                9.38,
-                -75.0,
-                -77.52,
-                -67.36,
-                -29.41
+                -62.5
               ]
             }
           }
@@ -19280,79 +19253,52 @@
           "id": "uncut-skill-gem-18",
           "name": "Uncut Skill Gem (Level 18)",
           "category": "UncutGems",
-          "value": 0.03231,
-          "volumePerHour": 0.01077,
+          "value": 0.03424,
+          "volumePerHour": 0.01141,
           "pairs": [],
           "raw": {
             "id": "uncut-skill-gem-18",
-            "primaryValue": 0.03231,
-            "volumePrimaryValue": 0.01077,
+            "primaryValue": 0.03424,
+            "volumePrimaryValue": 0.01141,
             "maxVolumeCurrency": "exalted",
             "maxVolumeRate": 0.5,
             "sparkline": {
-              "totalChange": 0,
+              "totalChange": 20,
               "data": [
-                -16.67,
-                -18.33,
                 0,
-                -50,
-                -31.83,
-                -15.28,
-                0
+                -2,
+                20,
+                -40.0,
+                -18.2,
+                1.67,
+                20
               ]
             }
           }
         },
-        "uncut-skill-gem-2": {
-          "id": "uncut-skill-gem-2",
-          "name": "Uncut Skill Gem (Level 2)",
+        "uncut-skill-gem-20": {
+          "id": "uncut-skill-gem-20",
+          "name": "Uncut Skill Gem (Level 20)",
           "category": "UncutGems",
-          "value": 0.008077,
-          "volumePerHour": 0.002692,
+          "value": 15.0,
+          "volumePerHour": 2.5,
           "pairs": [],
           "raw": {
-            "id": "uncut-skill-gem-2",
-            "primaryValue": 0.008077,
-            "volumePrimaryValue": 0.002692,
-            "maxVolumeCurrency": "exalted",
-            "maxVolumeRate": 2,
+            "id": "uncut-skill-gem-20",
+            "primaryValue": 15,
+            "volumePrimaryValue": 2.5,
+            "maxVolumeCurrency": "divine",
+            "maxVolumeRate": 0.06667,
             "sparkline": {
-              "totalChange": 0,
+              "totalChange": 150,
               "data": [
                 null,
+                0,
+                75.0,
                 null,
                 null,
-                null,
-                null,
-                null,
-                0
-              ]
-            }
-          }
-        },
-        "uncut-skill-gem-3": {
-          "id": "uncut-skill-gem-3",
-          "name": "Uncut Skill Gem (Level 3)",
-          "category": "UncutGems",
-          "value": 0.005384,
-          "volumePerHour": 0.002692,
-          "pairs": [],
-          "raw": {
-            "id": "uncut-skill-gem-3",
-            "primaryValue": 0.005384,
-            "volumePrimaryValue": 0.002692,
-            "maxVolumeCurrency": "exalted",
-            "maxVolumeRate": 3,
-            "sparkline": {
-              "totalChange": 0,
-              "data": [
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                0
+                108.3,
+                150
               ]
             }
           }
@@ -19361,13 +19307,13 @@
           "id": "uncut-spirit-gem-13",
           "name": "Uncut Spirit Gem (Level 13)",
           "category": "UncutGems",
-          "value": 0.01615,
-          "volumePerHour": 0.002692,
+          "value": 0.01712,
+          "volumePerHour": 0.002853,
           "pairs": [],
           "raw": {
             "id": "uncut-spirit-gem-13",
-            "primaryValue": 0.01615,
-            "volumePrimaryValue": 0.002692,
+            "primaryValue": 0.01712,
+            "volumePrimaryValue": 0.002853,
             "maxVolumeCurrency": "exalted",
             "maxVolumeRate": 1,
             "sparkline": {
@@ -19388,106 +19334,52 @@
           "id": "uncut-spirit-gem-14",
           "name": "Uncut Spirit Gem (Level 14)",
           "category": "UncutGems",
-          "value": 0.04846,
-          "volumePerHour": 0.01615,
+          "value": 0.05,
+          "volumePerHour": 0.008333,
           "pairs": [],
           "raw": {
             "id": "uncut-spirit-gem-14",
-            "primaryValue": 0.04846,
-            "volumePrimaryValue": 0.01615,
-            "maxVolumeCurrency": "exalted",
-            "maxVolumeRate": 0.3333,
-            "sparkline": {
-              "totalChange": -25,
-              "data": [
-                0,
-                25,
-                -50,
-                -37.5,
-                -79.17,
-                -75,
-                -25
-              ]
-            }
-          }
-        },
-        "uncut-spirit-gem-16": {
-          "id": "uncut-spirit-gem-16",
-          "name": "Uncut Spirit Gem (Level 16)",
-          "category": "UncutGems",
-          "value": 0.02827,
-          "volumePerHour": 0.01885,
-          "pairs": [],
-          "raw": {
-            "id": "uncut-spirit-gem-16",
-            "primaryValue": 0.02827,
-            "volumePrimaryValue": 0.01885,
-            "maxVolumeCurrency": "exalted",
-            "maxVolumeRate": 0.5714,
-            "sparkline": {
-              "totalChange": 75.0,
-              "data": [
-                0,
-                400,
-                300,
-                null,
-                0,
-                -75.0,
-                75.0
-              ]
-            }
-          }
-        },
-        "uncut-spirit-gem-17": {
-          "id": "uncut-spirit-gem-17",
-          "name": "Uncut Spirit Gem (Level 17)",
-          "category": "UncutGems",
-          "value": 0.06461,
-          "volumePerHour": 0.03231,
-          "pairs": [],
-          "raw": {
-            "id": "uncut-spirit-gem-17",
-            "primaryValue": 0.06461,
-            "volumePrimaryValue": 0.03231,
-            "maxVolumeCurrency": "exalted",
-            "maxVolumeRate": 0.25,
+            "primaryValue": 0.05,
+            "volumePrimaryValue": 0.008333,
+            "maxVolumeCurrency": "chaos",
+            "maxVolumeRate": 1,
             "sparkline": {
               "totalChange": 0,
               "data": [
-                -12.5,
-                525,
+                0,
                 null,
-                -75,
-                -62.5,
-                -85.0,
+                null,
+                null,
+                null,
+                200,
                 0
               ]
             }
           }
         },
-        "uncut-support-gem-1": {
-          "id": "uncut-support-gem-1",
-          "name": "Uncut Support Gem (Level 1)",
+        "uncut-spirit-gem-8": {
+          "id": "uncut-spirit-gem-8",
+          "name": "Uncut Spirit Gem (Level 8)",
           "category": "UncutGems",
-          "value": 0.01367,
-          "volumePerHour": 0.02961,
+          "value": 0.03424,
+          "volumePerHour": 0.005707,
           "pairs": [],
           "raw": {
-            "id": "uncut-support-gem-1",
-            "primaryValue": 0.01367,
-            "volumePrimaryValue": 0.02961,
+            "id": "uncut-spirit-gem-8",
+            "primaryValue": 0.03424,
+            "volumePrimaryValue": 0.005707,
             "maxVolumeCurrency": "exalted",
-            "maxVolumeRate": 1.18,
+            "maxVolumeRate": 0.5,
             "sparkline": {
-              "totalChange": 238.5,
+              "totalChange": 100,
               "data": [
                 null,
-                null,
-                null,
-                null,
+                0,
                 0,
                 null,
-                238.5
+                null,
+                null,
+                100
               ]
             }
           }
@@ -19496,17 +19388,17 @@
           "id": "uncut-support-gem-4",
           "name": "Uncut Support Gem (Level 4)",
           "category": "UncutGems",
-          "value": 0.008077,
-          "volumePerHour": 0.005384,
+          "value": 0.005707,
+          "volumePerHour": 0.002853,
           "pairs": [],
           "raw": {
             "id": "uncut-support-gem-4",
-            "primaryValue": 0.008077,
-            "volumePrimaryValue": 0.005384,
+            "primaryValue": 0.005707,
+            "volumePrimaryValue": 0.002853,
             "maxVolumeCurrency": "exalted",
-            "maxVolumeRate": 2,
+            "maxVolumeRate": 3,
             "sparkline": {
-              "totalChange": -76.42,
+              "totalChange": -84.28,
               "data": [
                 0,
                 -52.84,
@@ -19514,7 +19406,7 @@
                 17.9,
                 68.01,
                 135.8,
-                -76.42
+                -84.28
               ]
             }
           }
@@ -19523,25 +19415,25 @@
           "id": "uncut-support-gem-5",
           "name": "Uncut Support Gem (Level 5)",
           "category": "UncutGems",
-          "value": 0.009605,
-          "volumePerHour": 0.05923,
+          "value": 0.01556,
+          "volumePerHour": 0.05707,
           "pairs": [],
           "raw": {
             "id": "uncut-support-gem-5",
-            "primaryValue": 0.009605,
-            "volumePrimaryValue": 0.05923,
+            "primaryValue": 0.01556,
+            "volumePrimaryValue": 0.05707,
             "maxVolumeCurrency": "exalted",
-            "maxVolumeRate": 1.68,
+            "maxVolumeRate": 1.1,
             "sparkline": {
-              "totalChange": -40.54,
+              "totalChange": -9.09,
               "data": [
                 12.0,
-                31.57,
-                26.71,
-                -22.06,
-                -17.63,
-                -26.62,
-                -40.54
+                23.68,
+                18.62,
+                -9.72,
+                -19.11,
+                -18.29,
+                -9.09
               ]
             }
           }
@@ -19551,12 +19443,12 @@
           "name": "Perfect Essence of Battle",
           "category": "Essences",
           "value": 3.0,
-          "volumePerHour": 1.0,
+          "volumePerHour": 0.5,
           "pairs": [],
           "raw": {
             "id": "perfect-essence-of-battle",
             "primaryValue": 3,
-            "volumePrimaryValue": 1.0,
+            "volumePrimaryValue": 0.5,
             "maxVolumeCurrency": "divine",
             "maxVolumeRate": 0.3333,
             "sparkline": {
@@ -19573,56 +19465,110 @@
             }
           }
         },
-        "greater-essence-of-abrasion": {
-          "id": "greater-essence-of-abrasion",
-          "name": "Greater Essence of Abrasion",
+        "essence-of-the-body": {
+          "id": "essence-of-the-body",
+          "name": "Essence of the Body",
           "category": "Essences",
-          "value": 0.1615,
-          "volumePerHour": 0.02692,
+          "value": 0.01712,
+          "volumePerHour": 0.002853,
           "pairs": [],
           "raw": {
-            "id": "greater-essence-of-abrasion",
-            "primaryValue": 0.1615,
-            "volumePrimaryValue": 0.02692,
-            "maxVolumeCurrency": "exalted",
-            "maxVolumeRate": 0.1,
-            "sparkline": {
-              "totalChange": 900,
-              "data": [
-                100,
-                1200,
-                775.0,
-                633.3,
-                1456,
-                300,
-                900
-              ]
-            }
-          }
-        },
-        "greater-essence-of-electricity": {
-          "id": "greater-essence-of-electricity",
-          "name": "Greater Essence of Electricity",
-          "category": "Essences",
-          "value": 0.01615,
-          "volumePerHour": 0.002692,
-          "pairs": [],
-          "raw": {
-            "id": "greater-essence-of-electricity",
-            "primaryValue": 0.01615,
-            "volumePrimaryValue": 0.002692,
+            "id": "essence-of-the-body",
+            "primaryValue": 0.01712,
+            "volumePrimaryValue": 0.002853,
             "maxVolumeCurrency": "exalted",
             "maxVolumeRate": 1,
             "sparkline": {
               "totalChange": 0,
               "data": [
-                0,
-                16.67,
-                150.0,
-                166.7,
                 null,
-                33.33,
+                null,
+                null,
+                null,
+                null,
+                null,
                 0
+              ]
+            }
+          }
+        },
+        "essence-of-the-infinite": {
+          "id": "essence-of-the-infinite",
+          "name": "Essence of the Infinite",
+          "category": "Essences",
+          "value": 0.0856,
+          "volumePerHour": 0.01427,
+          "pairs": [],
+          "raw": {
+            "id": "essence-of-the-infinite",
+            "primaryValue": 0.0856,
+            "volumePrimaryValue": 0.01427,
+            "maxVolumeCurrency": "exalted",
+            "maxVolumeRate": 0.2,
+            "sparkline": {
+              "totalChange": 0,
+              "data": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                0
+              ]
+            }
+          }
+        },
+        "greater-essence-of-flames": {
+          "id": "greater-essence-of-flames",
+          "name": "Greater Essence of Flames",
+          "category": "Essences",
+          "value": 0.1712,
+          "volumePerHour": 0.02853,
+          "pairs": [],
+          "raw": {
+            "id": "greater-essence-of-flames",
+            "primaryValue": 0.1712,
+            "volumePrimaryValue": 0.02853,
+            "maxVolumeCurrency": "exalted",
+            "maxVolumeRate": 0.1,
+            "sparkline": {
+              "totalChange": 900,
+              "data": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                0,
+                900
+              ]
+            }
+          }
+        },
+        "greater-essence-of-abrasion": {
+          "id": "greater-essence-of-abrasion",
+          "name": "Greater Essence of Abrasion",
+          "category": "Essences",
+          "value": 0.1712,
+          "volumePerHour": 0.02853,
+          "pairs": [],
+          "raw": {
+            "id": "greater-essence-of-abrasion",
+            "primaryValue": 0.1712,
+            "volumePrimaryValue": 0.02853,
+            "maxVolumeCurrency": "exalted",
+            "maxVolumeRate": 0.1,
+            "sparkline": {
+              "totalChange": 400,
+              "data": [
+                0,
+                550,
+                337.5,
+                266.7,
+                677.8,
+                100,
+                400
               ]
             }
           }
@@ -19631,13 +19577,13 @@
           "id": "greater-essence-of-grounding",
           "name": "Greater Essence of Grounding",
           "category": "Essences",
-          "value": 0.06461,
-          "volumePerHour": 0.01077,
+          "value": 0.06848,
+          "volumePerHour": 0.01141,
           "pairs": [],
           "raw": {
             "id": "greater-essence-of-grounding",
-            "primaryValue": 0.06461,
-            "volumePrimaryValue": 0.01077,
+            "primaryValue": 0.06848,
+            "volumePrimaryValue": 0.01141,
             "maxVolumeCurrency": "exalted",
             "maxVolumeRate": 0.25,
             "sparkline": {
@@ -19658,13 +19604,13 @@
           "id": "greater-essence-of-haste",
           "name": "Greater Essence of Haste",
           "category": "Essences",
-          "value": 0.1454,
-          "volumePerHour": 0.04846,
+          "value": 0.1541,
+          "volumePerHour": 0.02568,
           "pairs": [],
           "raw": {
             "id": "greater-essence-of-haste",
-            "primaryValue": 0.1454,
-            "volumePrimaryValue": 0.04846,
+            "primaryValue": 0.1541,
+            "volumePrimaryValue": 0.02568,
             "maxVolumeCurrency": "exalted",
             "maxVolumeRate": 0.1111,
             "sparkline": {
@@ -19681,73 +19627,19 @@
             }
           }
         },
-        "greater-essence-of-insulation": {
-          "id": "greater-essence-of-insulation",
-          "name": "Greater Essence of Insulation",
+        "greater-essence-of-seeking": {
+          "id": "greater-essence-of-seeking",
+          "name": "Greater Essence of Seeking",
           "category": "Essences",
-          "value": 0.01615,
-          "volumePerHour": 0.01346,
+          "value": 0.1284,
+          "volumePerHour": 0.0428,
           "pairs": [],
           "raw": {
-            "id": "greater-essence-of-insulation",
-            "primaryValue": 0.01615,
-            "volumePrimaryValue": 0.01346,
+            "id": "greater-essence-of-seeking",
+            "primaryValue": 0.1284,
+            "volumePrimaryValue": 0.0428,
             "maxVolumeCurrency": "exalted",
-            "maxVolumeRate": 1,
-            "sparkline": {
-              "totalChange": -81.82,
-              "data": [
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                -81.82
-              ]
-            }
-          }
-        },
-        "greater-essence-of-thawing": {
-          "id": "greater-essence-of-thawing",
-          "name": "Greater Essence of Thawing",
-          "category": "Essences",
-          "value": 0.01615,
-          "volumePerHour": 0.002692,
-          "pairs": [],
-          "raw": {
-            "id": "greater-essence-of-thawing",
-            "primaryValue": 0.01615,
-            "volumePrimaryValue": 0.002692,
-            "maxVolumeCurrency": "exalted",
-            "maxVolumeRate": 1,
-            "sparkline": {
-              "totalChange": 0,
-              "data": [
-                null,
-                null,
-                0,
-                null,
-                null,
-                400,
-                0
-              ]
-            }
-          }
-        },
-        "quipolatls-soul-core-of-flow": {
-          "id": "quipolatls-soul-core-of-flow",
-          "name": "Quipolatl's Soul Core of Flow",
-          "category": "SoulCores",
-          "value": 0.3231,
-          "volumePerHour": 0.05384,
-          "pairs": [],
-          "raw": {
-            "id": "quipolatls-soul-core-of-flow",
-            "primaryValue": 0.3231,
-            "volumePrimaryValue": 0.05384,
-            "maxVolumeCurrency": "exalted",
-            "maxVolumeRate": 0.05,
+            "maxVolumeRate": 0.1333,
             "sparkline": {
               "totalChange": 0,
               "data": [
@@ -19758,33 +19650,6 @@
                 null,
                 null,
                 0
-              ]
-            }
-          }
-        },
-        "soul-core-of-citaqualotl": {
-          "id": "soul-core-of-citaqualotl",
-          "name": "Soul Core of Citaqualotl",
-          "category": "SoulCores",
-          "value": 0.05654,
-          "volumePerHour": 0.01885,
-          "pairs": [],
-          "raw": {
-            "id": "soul-core-of-citaqualotl",
-            "primaryValue": 0.05654,
-            "volumePrimaryValue": 0.01885,
-            "maxVolumeCurrency": "exalted",
-            "maxVolumeRate": 0.2857,
-            "sparkline": {
-              "totalChange": -63.16,
-              "data": [
-                null,
-                0,
-                173.7,
-                null,
-                null,
-                415.8,
-                -63.16
               ]
             }
           }
@@ -19793,133 +19658,79 @@
           "id": "soul-core-of-tacati",
           "name": "Soul Core of Tacati",
           "category": "SoulCores",
-          "value": 0.08077,
-          "volumePerHour": 0.02692,
+          "value": 0.0428,
+          "volumePerHour": 0.01427,
           "pairs": [],
           "raw": {
             "id": "soul-core-of-tacati",
-            "primaryValue": 0.08077,
-            "volumePrimaryValue": 0.02692,
+            "primaryValue": 0.0428,
+            "volumePrimaryValue": 0.01427,
             "maxVolumeCurrency": "exalted",
-            "maxVolumeRate": 0.2,
+            "maxVolumeRate": 0.4,
             "sparkline": {
-              "totalChange": -74.36,
+              "totalChange": -50.0,
               "data": [
-                -33.76,
-                -43.02,
-                -27.64,
-                -40.17,
-                -48.72,
-                -61.54,
-                -74.36
+                166.7,
+                191.1,
+                182.2,
+                80,
+                100,
+                26.67,
+                -50.0
               ]
             }
           }
         },
-        "cat-idol": {
-          "id": "cat-idol",
-          "name": "Cat Idol",
-          "category": "Idols",
-          "value": 1.0,
-          "volumePerHour": 0.1667,
+        "soul-core-of-jiquani": {
+          "id": "soul-core-of-jiquani",
+          "name": "Soul Core of Jiquani",
+          "category": "SoulCores",
+          "value": 4.0,
+          "volumePerHour": 0.6667,
           "pairs": [],
           "raw": {
-            "id": "cat-idol",
-            "primaryValue": 1,
-            "volumePrimaryValue": 0.1667,
+            "id": "soul-core-of-jiquani",
+            "primaryValue": 4,
+            "volumePrimaryValue": 0.6667,
             "maxVolumeCurrency": "divine",
-            "maxVolumeRate": 1,
+            "maxVolumeRate": 0.25,
             "sparkline": {
-              "totalChange": 0,
+              "totalChange": 300,
               "data": [
                 null,
                 null,
-                null,
-                null,
-                null,
-                null,
-                0
+                0,
+                0,
+                100,
+                100,
+                300
               ]
             }
           }
         },
-        "idol-of-the-martyr": {
-          "id": "idol-of-the-martyr",
-          "name": "Idol of the Martyr",
-          "category": "Idols",
-          "value": 0.08077,
-          "volumePerHour": 0.01346,
+        "soul-core-of-opiloti": {
+          "id": "soul-core-of-opiloti",
+          "name": "Soul Core of Opiloti",
+          "category": "SoulCores",
+          "value": 0.0856,
+          "volumePerHour": 0.01427,
           "pairs": [],
           "raw": {
-            "id": "idol-of-the-martyr",
-            "primaryValue": 0.08077,
-            "volumePrimaryValue": 0.01346,
+            "id": "soul-core-of-opiloti",
+            "primaryValue": 0.0856,
+            "volumePrimaryValue": 0.01427,
             "maxVolumeCurrency": "exalted",
             "maxVolumeRate": 0.2,
             "sparkline": {
-              "totalChange": 0,
-              "data": [
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                0
-              ]
-            }
-          }
-        },
-        "desert-rune": {
-          "id": "desert-rune",
-          "name": "Desert Rune",
-          "category": "Runes",
-          "value": 0.03231,
-          "volumePerHour": 0.01077,
-          "pairs": [],
-          "raw": {
-            "id": "desert-rune",
-            "primaryValue": 0.03231,
-            "volumePrimaryValue": 0.01077,
-            "maxVolumeCurrency": "exalted",
-            "maxVolumeRate": 0.5,
-            "sparkline": {
-              "totalChange": 41.18,
+              "totalChange": 122.2,
               "data": [
                 0,
+                77.78,
                 null,
+                33.33,
                 null,
-                null,
-                -29.41,
-                null,
-                41.18
-              ]
-            }
-          }
-        },
-        "countess-seskes-rune-of-archery": {
-          "id": "countess-seskes-rune-of-archery",
-          "name": "Countess Seske's Rune of Archery",
-          "category": "Runes",
-          "value": 3.0,
-          "volumePerHour": 0.5,
-          "pairs": [],
-          "raw": {
-            "id": "countess-seskes-rune-of-archery",
-            "primaryValue": 3,
-            "volumePrimaryValue": 0.5,
-            "maxVolumeCurrency": "divine",
-            "maxVolumeRate": 0.3333,
-            "sparkline": {
-              "totalChange": 0,
-              "data": [
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                0
+                -55.56,
+                122.2
               ]
             }
           }
@@ -19928,25 +19739,25 @@
           "id": "greater-adept-rune",
           "name": "Greater Adept Rune",
           "category": "Runes",
-          "value": 0.04846,
-          "volumePerHour": 0.008077,
+          "value": 0.01712,
+          "volumePerHour": 0.002853,
           "pairs": [],
           "raw": {
             "id": "greater-adept-rune",
-            "primaryValue": 0.04846,
-            "volumePrimaryValue": 0.008077,
+            "primaryValue": 0.01712,
+            "volumePrimaryValue": 0.002853,
             "maxVolumeCurrency": "exalted",
-            "maxVolumeRate": 0.3333,
+            "maxVolumeRate": 1,
             "sparkline": {
-              "totalChange": -40,
+              "totalChange": -80,
               "data": [
-                0,
+                null,
                 null,
                 null,
                 null,
                 -80,
                 null,
-                -40
+                -80
               ]
             }
           }
@@ -19955,52 +19766,52 @@
           "id": "greater-desert-rune",
           "name": "Greater Desert Rune",
           "category": "Runes",
-          "value": 0.01615,
-          "volumePerHour": 0.002692,
+          "value": 0.00856,
+          "volumePerHour": 0.01141,
           "pairs": [],
           "raw": {
             "id": "greater-desert-rune",
-            "primaryValue": 0.01615,
-            "volumePrimaryValue": 0.002692,
+            "primaryValue": 0.00856,
+            "volumePrimaryValue": 0.01141,
             "maxVolumeCurrency": "exalted",
-            "maxVolumeRate": 1,
+            "maxVolumeRate": 2,
             "sparkline": {
-              "totalChange": 0,
+              "totalChange": -75.0,
               "data": [
-                100,
                 0,
-                0,
-                0,
-                84.44,
-                -33.33,
-                0
+                -50,
+                -50,
+                -50,
+                -7.78,
+                -66.67,
+                -75.0
               ]
             }
           }
         },
-        "greater-robust-rune": {
-          "id": "greater-robust-rune",
-          "name": "Greater Robust Rune",
+        "rune-of-the-blossom": {
+          "id": "rune-of-the-blossom",
+          "name": "Rune of the Blossom",
           "category": "Runes",
-          "value": 0.04846,
-          "volumePerHour": 0.008077,
+          "value": 0.2568,
+          "volumePerHour": 0.0428,
           "pairs": [],
           "raw": {
-            "id": "greater-robust-rune",
-            "primaryValue": 0.04846,
-            "volumePrimaryValue": 0.008077,
+            "id": "rune-of-the-blossom",
+            "primaryValue": 0.2568,
+            "volumePrimaryValue": 0.0428,
             "maxVolumeCurrency": "exalted",
-            "maxVolumeRate": 0.3333,
+            "maxVolumeRate": 0.06667,
             "sparkline": {
-              "totalChange": 50,
+              "totalChange": 1400,
               "data": [
-                0,
-                50,
                 null,
-                -50,
-                -50,
                 0,
-                50
+                1100,
+                null,
+                null,
+                null,
+                1400
               ]
             }
           }
@@ -20009,25 +19820,25 @@
           "id": "greater-body-rune",
           "name": "Greater Body Rune",
           "category": "Runes",
-          "value": 0.04442,
-          "volumePerHour": 0.02961,
+          "value": 0.01712,
+          "volumePerHour": 0.005707,
           "pairs": [],
           "raw": {
             "id": "greater-body-rune",
-            "primaryValue": 0.04442,
-            "volumePrimaryValue": 0.02961,
+            "primaryValue": 0.01712,
+            "volumePrimaryValue": 0.005707,
             "maxVolumeCurrency": "exalted",
-            "maxVolumeRate": 0.3636,
+            "maxVolumeRate": 1,
             "sparkline": {
-              "totalChange": 37.5,
+              "totalChange": -50,
               "data": [
                 0,
                 -50,
                 null,
                 -50,
                 -50,
-                0,
-                37.5
+                50,
+                -50
               ]
             }
           }
@@ -20036,25 +19847,25 @@
           "id": "greater-glacial-rune",
           "name": "Greater Glacial Rune",
           "category": "Runes",
-          "value": 0.03769,
-          "volumePerHour": 0.01885,
+          "value": 0.03424,
+          "volumePerHour": 0.005707,
           "pairs": [],
           "raw": {
             "id": "greater-glacial-rune",
-            "primaryValue": 0.03769,
-            "volumePrimaryValue": 0.01885,
+            "primaryValue": 0.03424,
+            "volumePrimaryValue": 0.005707,
             "maxVolumeCurrency": "exalted",
-            "maxVolumeRate": 0.4286,
+            "maxVolumeRate": 0.5,
             "sparkline": {
-              "totalChange": 55.56,
+              "totalChange": 100,
               "data": [
+                50.0,
+                null,
                 0,
-                -33.33,
-                -33.33,
-                -33.33,
-                0,
+                50.0,
                 44.44,
-                55.56
+                100,
+                100
               ]
             }
           }
@@ -20063,25 +19874,25 @@
           "id": "greater-iron-rune",
           "name": "Greater Iron Rune",
           "category": "Runes",
-          "value": 0.08077,
-          "volumePerHour": 0.01346,
+          "value": 0.1818,
+          "volumePerHour": 0.3333,
           "pairs": [],
           "raw": {
             "id": "greater-iron-rune",
-            "primaryValue": 0.08077,
-            "volumePrimaryValue": 0.01346,
-            "maxVolumeCurrency": "exalted",
-            "maxVolumeRate": 0.2,
+            "primaryValue": 0.1818,
+            "volumePrimaryValue": 0.3333,
+            "maxVolumeCurrency": "divine",
+            "maxVolumeRate": 5.5,
             "sparkline": {
-              "totalChange": 66.67,
+              "totalChange": -63.64,
               "data": [
-                15.48,
-                -50.0,
-                7.14,
-                -36.11,
-                -60.0,
-                -1.39,
-                66.67
+                null,
+                null,
+                null,
+                0,
+                null,
+                0,
+                -63.64
               ]
             }
           }
@@ -20090,13 +19901,13 @@
           "id": "greater-mind-rune",
           "name": "Greater Mind Rune",
           "category": "Runes",
-          "value": 0.01615,
-          "volumePerHour": 0.002692,
+          "value": 0.01712,
+          "volumePerHour": 0.005707,
           "pairs": [],
           "raw": {
             "id": "greater-mind-rune",
-            "primaryValue": 0.01615,
-            "volumePrimaryValue": 0.002692,
+            "primaryValue": 0.01712,
+            "volumePrimaryValue": 0.005707,
             "maxVolumeCurrency": "exalted",
             "maxVolumeRate": 1,
             "sparkline": {
@@ -20117,52 +19928,25 @@
           "id": "greater-resolve-rune",
           "name": "Greater Resolve Rune",
           "category": "Runes",
-          "value": 0.01615,
-          "volumePerHour": 0.002692,
+          "value": 0.3424,
+          "volumePerHour": 0.05707,
           "pairs": [],
           "raw": {
             "id": "greater-resolve-rune",
-            "primaryValue": 0.01615,
-            "volumePrimaryValue": 0.002692,
+            "primaryValue": 0.3424,
+            "volumePrimaryValue": 0.05707,
             "maxVolumeCurrency": "exalted",
-            "maxVolumeRate": 1,
+            "maxVolumeRate": 0.05,
             "sparkline": {
-              "totalChange": -45.45,
+              "totalChange": 1900,
               "data": [
-                0,
+                166.7,
                 null,
                 null,
                 null,
                 null,
                 null,
-                -45.45
-              ]
-            }
-          }
-        },
-        "greater-stone-rune": {
-          "id": "greater-stone-rune",
-          "name": "Greater Stone Rune",
-          "category": "Runes",
-          "value": 0.01615,
-          "volumePerHour": 0.005384,
-          "pairs": [],
-          "raw": {
-            "id": "greater-stone-rune",
-            "primaryValue": 0.01615,
-            "volumePrimaryValue": 0.005384,
-            "maxVolumeCurrency": "exalted",
-            "maxVolumeRate": 1,
-            "sparkline": {
-              "totalChange": 0,
-              "data": [
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                0
+                1900
               ]
             }
           }
@@ -20171,25 +19955,25 @@
           "id": "greater-storm-rune",
           "name": "Greater Storm Rune",
           "category": "Runes",
-          "value": 0.04846,
-          "volumePerHour": 0.02423,
+          "value": 0.03995,
+          "volumePerHour": 0.01997,
           "pairs": [],
           "raw": {
             "id": "greater-storm-rune",
-            "primaryValue": 0.04846,
-            "volumePrimaryValue": 0.02423,
+            "primaryValue": 0.03995,
+            "volumePrimaryValue": 0.01997,
             "maxVolumeCurrency": "exalted",
-            "maxVolumeRate": 0.3333,
+            "maxVolumeRate": 0.4286,
             "sparkline": {
-              "totalChange": 200,
+              "totalChange": 16.67,
               "data": [
-                83.33,
-                -63.33,
-                0,
-                0,
-                8.33,
-                200,
-                200
+                -50.0,
+                -80.0,
+                -50,
+                -50,
+                -44.44,
+                16.67,
+                16.67
               ]
             }
           }
@@ -20221,46 +20005,19 @@
             }
           }
         },
-        "lesser-glacial-rune": {
-          "id": "lesser-glacial-rune",
-          "name": "Lesser Glacial Rune",
+        "rune-of-the-hunt": {
+          "id": "rune-of-the-hunt",
+          "name": "Rune of the Hunt",
           "category": "Runes",
-          "value": 0.01615,
-          "volumePerHour": 0.002692,
+          "value": 0.3082,
+          "volumePerHour": 0.05136,
           "pairs": [],
           "raw": {
-            "id": "lesser-glacial-rune",
-            "primaryValue": 0.01615,
-            "volumePrimaryValue": 0.002692,
+            "id": "rune-of-the-hunt",
+            "primaryValue": 0.3082,
+            "volumePrimaryValue": 0.05136,
             "maxVolumeCurrency": "exalted",
-            "maxVolumeRate": 1,
-            "sparkline": {
-              "totalChange": -66.67,
-              "data": [
-                0,
-                null,
-                null,
-                null,
-                null,
-                -66.67,
-                -66.67
-              ]
-            }
-          }
-        },
-        "rune-of-renown": {
-          "id": "rune-of-renown",
-          "name": "Rune of Renown",
-          "category": "Runes",
-          "value": 1.0,
-          "volumePerHour": 0.1667,
-          "pairs": [],
-          "raw": {
-            "id": "rune-of-renown",
-            "primaryValue": 1,
-            "volumePrimaryValue": 0.1667,
-            "maxVolumeCurrency": "divine",
-            "maxVolumeRate": 1,
+            "maxVolumeRate": 0.05556,
             "sparkline": {
               "totalChange": 0,
               "data": [
@@ -20269,33 +20026,6 @@
                 null,
                 null,
                 null,
-                null,
-                0
-              ]
-            }
-          }
-        },
-        "saqawals-rune-of-the-sky": {
-          "id": "saqawals-rune-of-the-sky",
-          "name": "Saqawal's Rune of the Sky",
-          "category": "Runes",
-          "value": 0.8077,
-          "volumePerHour": 0.1346,
-          "pairs": [],
-          "raw": {
-            "id": "saqawals-rune-of-the-sky",
-            "primaryValue": 0.8077,
-            "volumePrimaryValue": 0.1346,
-            "maxVolumeCurrency": "exalted",
-            "maxVolumeRate": 0.02,
-            "sparkline": {
-              "totalChange": 0,
-              "data": [
-                null,
-                null,
-                null,
-                null,
-                0,
                 null,
                 0
               ]
